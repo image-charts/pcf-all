@@ -1,6 +1,6 @@
 {
   "name": "@image-charts/pcf-all",
-  "version": "1.0.1",
+  "version": "1.0.0",
   "description": "Image-Charts Complete PCF Component Suite for Microsoft Power Apps - All chart types included",
   "scripts": {
     "postinstall": "node scripts/postinstall.js"
@@ -41,12 +41,12 @@
     "LICENSE"
   ],
   "dependencies": {
-    "@image-charts/pcf-qrcode": "github:image-charts/pcf-qrcode",
-    "@image-charts/pcf-barchart": "github:image-charts/pcf-barchart",
-    "@image-charts/pcf-piechart": "github:image-charts/pcf-piechart",
-    "@image-charts/pcf-linechart": "github:image-charts/pcf-linechart",
-    "@image-charts/pcf-doughnut": "github:image-charts/pcf-doughnut",
-    "@image-charts/pcf-generic": "github:image-charts/pcf-generic"
+    "@image-charts/pcf-qrcode": "github:image-charts/pcf-qrcode#7accaa95153b8983887913d653c621066bbbc7f8",
+    "@image-charts/pcf-barchart": "github:image-charts/pcf-barchart#90aa3b4ca38324c89c42bca74a02e563ee1732bc",
+    "@image-charts/pcf-piechart": "github:image-charts/pcf-piechart#4136932fe037e475de73e473fe6aaedc51359ef6",
+    "@image-charts/pcf-linechart": "github:image-charts/pcf-linechart#035f9a5d3a8fa0b137c4bd9c260d8286c4b92a90",
+    "@image-charts/pcf-doughnut": "github:image-charts/pcf-doughnut#a92ee89d74d084aad086c4d9becb792cf4844574",
+    "@image-charts/pcf-generic": "github:image-charts/pcf-generic#4a005763d026904f29876920ddf4cd307c8bfbcb"
   },
   "engines": {
     "node": ">=18.0.0"
